@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+twilio
+websockets
+httpx
+python-dotenv
+pandas
+openpyxl
+openai
+google-generativeai
+python-multipart
